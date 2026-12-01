@@ -4,9 +4,9 @@
 
 ## 界面预览
 
-![懒人听书首页](screenshots/home.jpg)
+![懒人听书首页，左侧为榜单与个人入口](screenshots/home.jpg)
 
-<p align="center"><img src="screenshots/library.png" alt="收听记录与我的收藏" width="206"></p>
+![书籍详情与完整章节目录](screenshots/detail.jpg)
 
 ## 安装
 
