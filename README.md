@@ -2,6 +2,12 @@
 
 `https://www.lanrentingshu.com/` 的 MyGo Music 独立插件仓库。站点前端是 Nuxt/Vue 单页应用，插件直接走同域 `/api/`，不解析 HTML。
 
+## 界面预览
+
+![懒人听书首页](screenshots/home.jpg)
+
+<p align="center"><img src="screenshots/library.png" alt="收听记录与我的收藏" width="206"></p>
+
 ## 安装
 
 1. 下载本仓库 [dist/lrts-1.0.0.zip](dist/lrts-1.0.0.zip)；
@@ -36,6 +42,7 @@
 plugin.json       插件清单
 index.js          插件实现
 icon.png          插件图标
+screenshots/      界面截图
 dist/             可直接安装的 zip
 DISCLAIMER.md     免责声明
 ```
